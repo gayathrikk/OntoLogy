@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-13T12:55:54 IST" name="Default suite" finished-at="2026-03-13T12:56:02 IST" duration-ms="7942">
+    <groups>
+    </groups>
+    <test started-at="2026-03-13T12:55:54 IST" name="Default test" finished-at="2026-03-13T12:56:02 IST" duration-ms="7942">
+      <class name="test.on.Atlas_notes">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.on.Atlas_notes@5b03b9fe]" started-at="2026-03-13T12:55:53 IST" name="setup" finished-at="2026-03-13T12:55:54 IST" duration-ms="1434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="checkWebsiteLaunches()[pri:1, instance:test.on.Atlas_notes@5b03b9fe]" started-at="2026-03-13T12:55:54 IST" name="checkWebsiteLaunches" description="Check website launches successfully" finished-at="2026-03-13T12:56:00 IST" duration-ms="6340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkWebsiteLaunches -->
+        <test-method signature="checkApiReturns200()[pri:2, instance:test.on.Atlas_notes@5b03b9fe]" started-at="2026-03-13T12:56:00 IST" name="checkApiReturns200" description="Check GET /api/GW/getOntology/ returns HTTP 200" finished-at="2026-03-13T12:56:02 IST" duration-ms="1582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkApiReturns200 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.on.Atlas_notes@5b03b9fe]" started-at="2026-03-13T12:56:02 IST" name="tearDown" finished-at="2026-03-13T12:56:02 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.on.Atlas_notes -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
